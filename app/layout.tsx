@@ -1,7 +1,7 @@
 import type React from "react"
 import type { Metadata } from "next"
 import { Geist, Geist_Mono, Playfair_Display } from "next/font/google"
-import { Analytics } from "@vercel/analytics/next"
+//import { Analytics } from "@vercel/analytics/next"
 import "./globals.css"
 
 const _geist = Geist({ subsets: ["latin"] })
@@ -10,7 +10,7 @@ const _playfairDisplay = Playfair_Display({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
   title: "Para Ti, Mi Amor ❤️",
-  description: "Un regalo especial hecho con amor",
+  description: "Un regalo muy especial",
   generator: "v0.app",
   icons: {
     icon: [
@@ -40,7 +40,7 @@ export default function RootLayout({
     <html lang="es">
       <body className={`font-sans antialiased`}>
         {children}
-        <Analytics />
+        {/* { <Analytics /> } */}
       </body>
     </html>
   )
