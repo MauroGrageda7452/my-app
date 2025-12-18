@@ -94,7 +94,11 @@ export default function GiftPage() {
             </div>
 
             <p className="text-xl md:text-2xl text-muted-foreground mb-6 leading-relaxed">
-              Una cita dinamica pensado para comparitr un momento único 
+              Una cita dinamica pensado para comparitr un momento único. 
+              <br></br>El plan es pintar pieza de ceramica mientras merendamos uwu 
+            </p>
+
+            <p className="text-xl md:text-2xl text-muted-foreground mb-6 leading-relaxed">
             </p>
 
             <div className="flex flex-wrap justify-center gap-4 text-sm text-muted-foreground">
